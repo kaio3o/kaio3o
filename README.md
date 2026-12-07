@@ -6,7 +6,7 @@
 <!-- 動態打字機標題 (Dynamic Typing Title) -->
 <div align="center">
   <a href="https://github.com/kaio3o">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+NLP+Engineer;IoT+%26+Edge+Computing+Builder+(ESP32+%2F+MQTT);Unity+AR+Interactive+Experience+Creator" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+%26+AI%2FNLP+Developer;Python+%C2%B7+JavaScript+%C2%B7+C%23+%C2%B7+ESP32+%C2%B7+Unity;Building+practical+web%2C+data+%26+IoT+projects" alt="Typing SVG" />
   </a>
 </div>
 
@@ -132,13 +132,15 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=kaio3o&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="kaio3o's GitHub Stats" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaio3o&theme=tokyonight" alt="kaio3o's GitHub Stats" />
       </td>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaio3o&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top Langs" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaio3o&theme=tokyonight" alt="Top Langs" />
       </td>
     </tr>
   </table>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=kaio3o&theme=tokyonight&hide_border=true&background=1a1b26" alt="kaio3o's GitHub Streak" />
 </div>
 
 <!-- 動態頁尾波浪 (Dynamic Footer Wave) -->
