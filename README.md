@@ -1,25 +1,18 @@
-<!-- 動態頁首波浪 (Dynamic Header Wave) -->
+<!-- ASCII Art 動態像素畫 (Animated ASCII & Pixel Art Hero) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3b4261,100:7aa2f7&height=200&section=header&text=Hi%2C%20I%27m%20kaio3o%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%2F%20NLP%20Engineer%20%C2%B7%20IoT%20%26%20AR%20Builder&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="kaio3o header wave" />
+  <img src="./assets/ascii-art.svg" width="840" alt="kaio3o ASCII Art & Pixel Bot" />
 </div>
 
 <!-- 動態打字機標題 (Dynamic Typing Title) -->
 <div align="center">
   <a href="https://github.com/kaio3o">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+NLP+Engineer;IoT+%26+Edge+Computing+Builder+(ESP32+%2F+MQTT);Unity+AR+Interactive+Experience+Creator;%E5%B0%88%E6%B3%A8%E6%96%BC%E5%85%A8%E7%AB%AF%E7%B3%BB%E7%B5%B1%E3%80%81NLP+%E8%88%87%E9%82%8A%E7%B7%A3%E7%89%A9%E8%81%AF%E7%B6%B2%E6%87%89%E7%94%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+NLP+Engineer;IoT+%26+Edge+Computing+Builder+(ESP32+%2F+MQTT);Unity+AR+Interactive+Experience+Creator;%E5%B0%88%E6%B3%A8%E6%96%BC%E5%85%A8%E7%AB%AF%E7%B3%BB%E7%B5%B1%E3%80%81NLP+%E8%88%87%E9%82%8A%E7%B7%A3%E7%89%A9%E8%81%AF%E7%B6%B2%E6%87%89%E7%94%A8" alt="Typing SVG" />
   </a>
 </div>
 
-<!-- ASCII Art 動態像素畫 (Animated ASCII & Pixel Art) -->
-<div align="center">
-  <img src="./assets/ascii-art.svg" width="840" alt="kaio3o ASCII Art & Pixel Bot" />
-</div>
-
-<br/>
-
 <div align="center">
   <a href="https://github.com/kaio3o">
-    <img src="https://img.shields.io/badge/GitHub-kaio3o-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-kaio3o-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=24283b" alt="GitHub" />
   </a>
 </div>
 
@@ -139,10 +132,10 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=kaio3o&show_icons=true&theme=tokyonight&hide_border=true" alt="kaio3o's GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=kaio3o&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="kaio3o's GitHub Stats" />
       </td>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaio3o&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaio3o&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top Langs" />
       </td>
     </tr>
   </table>
@@ -150,5 +143,5 @@
 
 <!-- 動態頁尾波浪 (Dynamic Footer Wave) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3b4261,100:1a1b26&height=120&section=footer" width="100%" alt="kaio3o footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=100&section=footer" width="100%" alt="kaio3o footer wave" />
 </div>

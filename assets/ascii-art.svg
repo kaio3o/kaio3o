@@ -113,52 +113,54 @@
   </g>
 
   <!-- Left: ASCII Art Logo & Terminal Status -->
-  <g transform="translate(26, 58)">
+  <g transform="translate(28, 62)">
     <text x="0" y="0" class="mono ascii-title"> _         _       _____       </text>
     <text x="0" y="15" class="mono ascii-title">| | ____ _(_) ___ |___ /  ___  </text>
     <text x="0" y="30" class="mono ascii-title">| |/ / _` | |/ _ \  |_ \ / _ \ </text>
     <text x="0" y="45" class="mono ascii-title">|   &lt; (_| | | (_) |___) | (_) |</text>
     <text x="0" y="60" class="mono ascii-title">|_|\_\__,_|_|\___/|____/ \___/ </text>
 
-    <text x="0" y="92" class="mono term-text"><tspan class="term-prompt">➜</tspan> <tspan class="term-cmd">whoami</tspan>   Full-Stack · AI/NLP · IoT · Unity AR</text>
-    <text x="0" y="114" class="mono term-text"><tspan class="term-prompt">➜</tspan> <tspan class="term-cmd">status</tspan>   <tspan class="term-accent">[ONLINE]</tspan> Building smart systems &amp; edge AI</text>
-    <text x="0" y="136" class="mono term-text"><tspan class="term-prompt">➜</tspan> <tspan class="term-cmd">stack</tspan>    Python | JS | C# | PyTorch | ESP32 | Unity</text>
-    <rect x="405" y="124" width="8" height="14" class="cursor"/>
+    <text x="0" y="92" class="mono term-text"><tspan class="term-prompt">&#x279C;</tspan> <tspan class="term-cmd">whoami</tspan>   Full-Stack · AI/NLP · IoT · Unity AR</text>
+    <text x="0" y="114" class="mono term-text"><tspan class="term-prompt">&#x279C;</tspan> <tspan class="term-cmd">status</tspan>   <tspan class="term-accent">[ONLINE]</tspan> Building smart systems &amp; edge AI</text>
+    <text x="0" y="136" class="mono term-text"><tspan class="term-prompt">&#x279C;</tspan> <tspan class="term-cmd">stack</tspan>    Python | JS | C# | PyTorch | ESP32 | Unity</text>
+    <rect x="402" y="124" width="8" height="14" class="cursor"/>
   </g>
 
   <!-- Right: Animated Pixel Art Cyber Bot / Cat -->
-  <g transform="translate(625, 58)" class="float-bot">
-    <!-- Antenna -->
-    <rect x="56" y="0" width="8" height="8" fill="#f7768e" class="pulse-bar"/>
-    <rect x="56" y="8" width="8" height="8" fill="#565f89"/>
-    <!-- Ears -->
-    <rect x="24" y="16" width="16" height="8" fill="#7aa2f7"/>
-    <rect x="80" y="16" width="16" height="8" fill="#7aa2f7"/>
-    <rect x="24" y="24" width="72" height="8" fill="#7aa2f7"/>
-    <!-- Head Outline -->
-    <rect x="16" y="32" width="88" height="56" fill="#24283b" stroke="#7aa2f7" stroke-width="4"/>
-    <!-- Visor -->
-    <rect x="24" y="40" width="72" height="32" fill="#1a1b26"/>
-    <!-- Eyes -->
-    <g class="eye-blink">
-      <rect x="34" y="48" width="14" height="14" fill="#7dcfff"/>
-      <rect x="72" y="48" width="14" height="14" fill="#7dcfff"/>
-      <rect x="38" y="52" width="4" height="4" fill="#ffffff"/>
-      <rect x="76" y="52" width="4" height="4" fill="#ffffff"/>
+  <g transform="translate(650, 62)">
+    <g class="float-bot">
+      <!-- Antenna -->
+      <rect x="56" y="0" width="8" height="8" fill="#f7768e" class="pulse-bar"/>
+      <rect x="56" y="8" width="8" height="8" fill="#565f89"/>
+      <!-- Ears -->
+      <rect x="24" y="16" width="16" height="8" fill="#7aa2f7"/>
+      <rect x="80" y="16" width="16" height="8" fill="#7aa2f7"/>
+      <rect x="24" y="24" width="72" height="8" fill="#7aa2f7"/>
+      <!-- Head Outline -->
+      <rect x="16" y="32" width="88" height="56" fill="#24283b" stroke="#7aa2f7" stroke-width="4"/>
+      <!-- Visor -->
+      <rect x="24" y="40" width="72" height="32" fill="#1a1b26"/>
+      <!-- Eyes -->
+      <g class="eye-blink">
+        <rect x="34" y="48" width="14" height="14" fill="#7dcfff"/>
+        <rect x="72" y="48" width="14" height="14" fill="#7dcfff"/>
+        <rect x="38" y="52" width="4" height="4" fill="#ffffff"/>
+        <rect x="76" y="52" width="4" height="4" fill="#ffffff"/>
+      </g>
+      <!-- Mouth / Cheek -->
+      <rect x="52" y="64" width="16" height="4" fill="#bb9af7"/>
+      <rect x="28" y="64" width="8" height="4" fill="#f7768e" opacity="0.7"/>
+      <rect x="84" y="64" width="8" height="4" fill="#f7768e" opacity="0.7"/>
+      <!-- Body -->
+      <rect x="32" y="92" width="56" height="28" fill="#3b4261"/>
+      <rect x="44" y="98" width="32" height="16" fill="#1a1b26"/>
+      <!-- Chest Pixel Heart/Core -->
+      <rect x="56" y="102" width="8" height="8" fill="#9ece6a" class="pulse-bar"/>
+      <!-- Arms -->
+      <rect x="16" y="96" width="12" height="20" fill="#7aa2f7"/>
+      <rect x="92" y="96" width="12" height="20" fill="#7aa2f7"/>
+      <!-- Shadow -->
+      <rect x="28" y="132" width="64" height="6" rx="3" fill="#0f0f14" opacity="0.8"/>
     </g>
-    <!-- Mouth / Cheek -->
-    <rect x="52" y="64" width="16" height="4" fill="#bb9af7"/>
-    <rect x="28" y="64" width="8" height="4" fill="#f7768e" opacity="0.7"/>
-    <rect x="84" y="64" width="8" height="4" fill="#f7768e" opacity="0.7"/>
-    <!-- Body -->
-    <rect x="32" y="92" width="56" height="28" fill="#3b4261"/>
-    <rect x="44" y="98" width="32" height="16" fill="#1a1b26"/>
-    <!-- Chest Pixel Heart/Core -->
-    <rect x="56" y="102" width="8" height="8" fill="#9ece6a" class="pulse-bar"/>
-    <!-- Arms -->
-    <rect x="16" y="96" width="12" height="20" fill="#7aa2f7"/>
-    <rect x="92" y="96" width="12" height="20" fill="#7aa2f7"/>
-    <!-- Shadow -->
-    <rect x="28" y="132" width="64" height="6" rx="3" fill="#0f0f14" opacity="0.8"/>
   </g>
 </svg>
