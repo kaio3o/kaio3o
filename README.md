@@ -1,12 +1,12 @@
 <!-- ASCII Art 動態像素畫 (Animated ASCII & Pixel Art Hero) -->
 <div align="center">
-  <img src="./assets/ascii-art.svg" width="840" alt="kaio3o ASCII Art & Pixel Bot" />
+  <img src="./assets/terminal-banner.svg" width="840" alt="kaio3o ASCII Art & Pixel Bot" />
 </div>
 
 <!-- 動態打字機標題 (Dynamic Typing Title) -->
 <div align="center">
   <a href="https://github.com/kaio3o">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+NLP+Engineer;IoT+%26+Edge+Computing+Builder+(ESP32+%2F+MQTT);Unity+AR+Interactive+Experience+Creator;%E5%B0%88%E6%B3%A8%E6%96%BC%E5%85%A8%E7%AB%AF%E7%B3%BB%E7%B5%B1%E3%80%81NLP+%E8%88%87%E9%82%8A%E7%B7%A3%E7%89%A9%E8%81%AF%E7%B6%B2%E6%87%89%E7%94%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+NLP+Engineer;IoT+%26+Edge+Computing+Builder+(ESP32+%2F+MQTT);Unity+AR+Interactive+Experience+Creator" alt="Typing SVG" />
   </a>
 </div>
 
